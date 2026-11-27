@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <nav id="nav">
+            <div id="nav-logo">
+            <a href="" class="logo"><img src="images/logo.png" alt="logo" id="logo"></a>
+            </div>
+            <div id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="events.html">Event</a>
+                <a href="registration.html">Register</a>
+                <a href="#footer">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <section id="banner">
+        <div class="banner-div">
+            <div id="content_div">
+                <h1>EVENT HUB</h1>
+                <p>Discover. Participate. Connect.</p>
+                <p>Your campus, your events, your opportunities!</p>
+                <p>Explore exciting workshops, coding competitions, seminars, cultural programmes, and career development sessions. Find events that match your interests, register with ease, and make every opportunity count.</p>
+            </div>
+             <div id="img_div">
+                <img src="images/campus_event.jpeg" alt="campus event" id="campus_img">
+            </div>
+            </div>
+    </section>
+    <br>
+    <section id="event-cards">
+        <h2>Upcoming Events</h2>
+        <p>Don't miss out on exciting opportunities! Explore our upcoming events, discover activities that match your interests, and get ready to participate. From technical challenges to creative experiences, there is something for everyone. Choose your favourite event and reserve your spot today!</p>
+        <div class="card-group">
+            <div class="card">
+                <div class="card-img-top" >
+                    <img src="images/coding.jpg" alt="Coding Competition" class="img">
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title">CodeQuest 2026</h3>
+                    <small class="card-text">Coding Competition</small><br>
+                    <small class="card-text">December 10, 2026</small><br>
+                    <small class="card-text">Seminar Hall</small><br>
+                    <p class="card-text">Challenge your programming skills, solve real-world problems, and compete with talented developers in an exciting coding competition.</p>
+                    <p class="card-text"><small class="text-body-secondary">Fee: ₹150</small></p>
+                    <a href="events.html"><button class="btn">view details</button></a>
+                    <a href="registration.html"><button class="btn">register now</button></a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-top" >
+                    <img src="images/tech_workshop.jpg" alt="Technical Workshop" class="img">
+                </div>
+                <div class="card-body">
+                <h3 class="card-title">Tech Innovation Workshop</h3>
+                <small class="card-text">Technical Workshop</small><br>
+                <small class="card-text">December 05, 2026</small><br>
+                <small class="card-text">Computer Lab 1</small><br>
+                <p class="card-text">Learn about emerging technologies and build practical technical skills through hands-on activities.</p>
+                <p class="card-text"><small class="text-body-secondary">Fee: ₹100</small></p>
+                <a href="events.html"><button class="btn">view details</button></a>
+                <a href="registration.html"><button class="btn">register now</button></a>   
+            </div>
+            </div>
+           <div class="card">
+            <div class="card-img-top" >
+                    <img src="images/seminar.jpg" alt="Career Development Seminar" class="img">
+                </div>
+            <div class="card-body">
+                <h3 class="card-title">Future Connect</h3>
+                <small class="card-text">Career Development Seminar</small><br>
+                <small class="card-text">December 15, 2026</small><br>
+                <small class="card-text">Main Auditorium</small><br>
+                <p class="card-text">Explore career opportunities, gain valuable industry insights, and learn essential skills from experienced professionals.</p>
+                <p class="card-text"><small class="text-body-secondary">Fee: Free</small></p>
+                <a href="events.html"><button class="btn">view details</button></a>
+                <a href="registration.html"><button class="btn">register now</button></a>
+            </div>
+            </div>
+            <div class="card">
+            <div class="card-img-top" >
+                    <img src="images/culturals.jpg" alt="Cultural Programme" class="img">
+                </div>
+            <div class="card-body">
+                <h3 class="card-title">Vibrance Fest 2026</h3>
+                <small class="card-text">Cultural Programme</small><br>
+                <small class="card-text">December 20, 2026</small><br>
+                <small class="card-text">College Open Stage</small><br>
+                <p class="card-text">Celebrate creativity and talent through exciting music, dance, art, and cultural performances. Showcase your skills and enjoy the celebration.</p>
+                <p class="card-text"><small class="text-body-secondary">Fee: ₹50</small></p>
+                <a href="events.html"><button class="btn">view details</button></a>
+                <a href="registration.html"><button class="btn">register now</button></a>
+            </div>
+            </div>
+        </div>
+    </section>
+<section id="dashboard">
+
+    <h1>Event Dashboard</h1>
+    <p class="dashboard-description">Overview of EventHub activities</p>
+
+    <div class="dashboard-container">
+
+        <div class="dashboard-card">
+            <h3>Total Events</h3>
+            <p id="totalEvents">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Total Registrations</h3>
+            <p id="totalRegistrations">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Technical Events</h3>
+            <p id="technicalEvents">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Cultural Events</h3>
+            <p id="culturalEvents">0</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>Cancelled Registrations</h3>
+            <p id="cancelledRegistrations">0</p>
+        </div>
+
+    </div>
+
+</section>
+<script src="js/events.js"></script>
+<script src="js/index.js"></script>
+<footer id="footer">
+    <hr>
+    <div>
+        <h4 class="footer-head">Contact Us</h4>
+        <a href="mailto">eventhub@institution.edu </a><br>
+        <a href="">+91 98765 43210</a>
+    </div>
+    <div>
+    <h4 class="footer-head">Quick Links</h4>
+        <a href="index.html">Home.</a>
+        <a href="events.html">Events.</a>
+        <a href="registration.html">Registrations</a>
+    </div>
+    <div>
+        <h4 class="footer-head">Follow Us</h4>
+        <a href="">Instagram.</a>
+        <a href="">Facebook.</a>
+        <a href="">Youtube.</a>
+    </div>
+    <hr>
+    © 2026 EventHub. All Rights Reserved.
+</footer>
+</body>
+</html>

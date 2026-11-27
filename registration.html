@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <nav id="nav">
+            <div id="nav-logo">
+            <a href="" class="logo"><img src="images/logo.png" alt="logo" id="logo"></a>
+            </div>
+            <div id="nav-links">
+                <a href="index.html">Home</a>
+                <a href="events.html">Event</a>
+                <a href="registration.html">Register</a>
+                <a href="#footer">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <section>
+            <form action="" id="form">
+                <h2>Event Registration</h2>
+                <label >FullName</label>
+                <input type="text" id="fname" required><br>
+                <small id="nameError"></small><br>
+                <label >Email</label>
+                <input type="email" id="email" required><br>
+                <small id="emailError"></small><br>
+                <label >Mobile Number</label>
+                <input type="tel" id="tel" minlength="10" maxlength="10" required><br>
+                <small id="telError"></small><br>
+                <label for="gender">Gender</label>
+                <input type="radio" value="female" name="gender">female
+                <input type="radio" value="male" name="gender">male
+                <input type="radio" value="other" name="gender">other <br>
+                <small id="genderError"></small><br>
+                <label for="department">Department</label>
+                <select name="department" required>
+                    <option >select dep</option>
+                    <option value="cse">CSE</option>
+                    <option value="ece">ECE</option>
+                    <option value="mech">ME</option>
+                    <option value="civil">CE</option>
+                    <option value="eee">EEE</option>
+                </select><br>
+                <label for="yos">Year of Study</label>
+                <select name="yos"  required>
+                    <option >select year of study</option>
+                    <option value="First Year">First Year</option>
+                    <option value="Second Year">Second Year</option>
+                    <option value="Third Year">Third Year</option>
+                    <option value="Fourth Year">Fourth Year</option>
+                </select><br>
+                <label for="event">Selected Event</label>
+                <select name="" id="event-select" required>
+                    <option >select event</option>
+                    <option value="CodeQuest 2026">CodeQuest 2026</option>
+                    <option value="Hackathon 2026">Hackathon 2026</option>
+                    <option value="Tech Trivia Challenge">Tech Trivia Challenge</option>
+                    <option value="Debugging Battle">Debugging Battle</option>
+                    <option value="Code Sprint">Code Sprint</option>
+                    <option value="Web Design Challenge">Web Design Challenge</option>
+                    <option value="Algorithm Arena">Algorithm Arena</option>
+                    <option value="Database Challenge">Database Challenge</option>
+                    <option value="Tech Innovation Workshop">Tech Innovation Workshop</option>
+                    <option value="Web Development Bootcamp">Web Development Bootcamp</option>
+                    <option value="Python Programming Workshop">Python Programming Workshop</option>
+                    <option value="UI/UX Design Workshop">UI/UX Design Workshop</option>
+                    <option value="Cyber Security Workshop">Cyber Security Workshop</option>
+                    <option value="Full Stack Development">Full Stack Development</option>
+                    <option value="Cloud Computing Workshop">Cloud Computing Workshop</option>
+                    <option value="Mobile App Development">Mobile App Development</option>
+                    <option value="Tech Talk 2026">Tech Talk 2026</option>
+                    <option value="AI and Machine Learning">AI and Machine Learning</option>
+                    <option value="Future of Robotics">Future of Robotics</option>
+                    <option value="Women in Technology">Women in Technology</option>
+                    <option value="Data Science Trends">Data Science Trends</option>
+                    <option value="Blockchain Technology">Blockchain Technology</option>
+                    <option value="Green Technology">Green Technology</option>
+                    <option value="Entrepreneurship Talk">Entrepreneurship Talk</option>
+                    <option value="Vibrance Fest 2026">Vibrance Fest 2026</option>
+                    <option value="Campus Talent Show">Campus Talent Show</option>
+                    <option value="Digital Art Exhibition">Digital Art Exhibition</option>
+                    <option value="Rhythm Night">Rhythm Night</option>
+                    <option value="Traditional Day">Traditional Day</option>
+                    <option value="Photography Contest">Photography Contest</option>
+                    <option value="Drama and Theatre Fest">Drama and Theatre Fest</option>
+                    <option value="Food and Culture Fest">Food and Culture Fest</option>
+                    <option value="Future Connect">Future Connect</option>
+                    <option value="Resume Building Workshop">Resume Building Workshop</option>
+                    <option value="Leadership and Teamwork">Leadership and Teamwork</option>
+                    <option value="Interview Preparation">Interview Preparation</option>
+                    <option value="Career Guidance Session">Career Guidance Session</option>
+                    <option value="LinkedIn Profile Building">LinkedIn Profile Building</option>
+                    <option value="Group Discussion Training">Group Discussion Training</option>
+                    <option value="Industry Expert Interaction">Industry Expert Interaction</option>
+                </select><br>
+                <label>Area of Interest</label>
+                <input type="checkbox" name="areaofinterest">Tech
+                <input type="checkbox" name="areaofinterest">Culturals
+                <input type="checkbox" name="areaofinterest">Seminar
+                <input type="checkbox" name="areaofinterest">Coding <br>
+                <input type="checkbox" name="areaofinterest">Career Development <br>
+                <small id="aoIError"></small><br>
+                <label for="comments">Additional Comments</label>
+                <textarea id="" rows="3" cols="30" placeholder="" maxlength="200"></textarea><br>
+                <button type="submit" class="btn">Register</button>
+            </form>
+
+    </section>
+    <section>
+        <div id="successMessage"></div>
+        <div id="registrationDetails"></div>
+    </section>
+
+    
+    <section class="event-section" id="myRegistrations">
+        <h1>My Registrations</h1>
+        <div id="myRegistrationsTable">
+        </div>
+    </section>
+
+<script src="js/registration.js"></script>
+
+    <footer id="footer">
+        <hr>
+        <div>
+            <h4 class="footer-head">Contact Us</h4>
+            <a href="mailto">eventhub@institution.edu </a><br>
+            <a href="">+91 98765 43210</a>
+        </div>
+        <div>
+        <h4 class="footer-head">Quick Links</h4>
+            <a href="index.html">Home.</a>
+            <a href="events.html">Events.</a>
+            <a href="registration.html">Registrations</a>
+        </div>
+        <div>
+            <h4 class="footer-head">Follow Us</h4>
+            <a href="">Instagram.</a>
+            <a href="">Facebook.</a>
+            <a href="">Youtube.</a>
+        </div>
+        <hr>
+        © 2026 EventHub. All Rights Reserved.
+    </footer>
+    <script src="js/registration.js"></script>
+</body>
+</html>
